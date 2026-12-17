@@ -1,17 +1,17 @@
 {
   "version": "5.2",
-  "updated_at": "17/12/2026 11:37",
+  "updated_at": "17/12/2026 17:55",
   "count": 89,
-  "new_count": 1,
+  "new_count": 0,
   "updated_count": 0,
-  "sources_ok": 14,
-  "sources_error": 16,
+  "sources_ok": 11,
+  "sources_error": 19,
   "sources_status": [
     {
       "fonte": "ANAC - Pubblicità legale",
       "ok": true,
       "trovate": 0,
-      "tempo": "0.62s",
+      "tempo": "0.73s",
       "errore": ""
     },
     {
@@ -19,20 +19,20 @@
       "ok": false,
       "trovate": 0,
       "tempo": "",
-      "errore": "HTTPSConnectionPool(host='www.sanita.puglia.it', port=443): Max retries exceeded with url: /web/asl-bari (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sanita.puglia.it', port=443) at 0x7dda9876e150>, 'Connection to www.sanita.puglia.it timed out. (connect timeout=5)'))"
+      "errore": "HTTPSConnectionPool(host='www.sanita.puglia.it', port=443): Max retries exceeded with url: /web/asl-bari (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sanita.puglia.it', port=443) at 0x7f1a6c1ecfb0>, 'Connection to www.sanita.puglia.it timed out. (connect timeout=5)'))"
     },
     {
       "fonte": "ASL Lecce",
       "ok": false,
       "trovate": 0,
       "tempo": "",
-      "errore": "HTTPSConnectionPool(host='www.sanita.puglia.it', port=443): Max retries exceeded with url: /web/asl-lecce (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sanita.puglia.it', port=443) at 0x7dda9a86c560>, 'Connection to www.sanita.puglia.it timed out. (connect timeout=5)'))"
+      "errore": "HTTPSConnectionPool(host='www.sanita.puglia.it', port=443): Max retries exceeded with url: /web/asl-lecce (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sanita.puglia.it', port=443) at 0x7f1a6d2ec5f0>, 'Connection to www.sanita.puglia.it timed out. (connect timeout=5)'))"
     },
     {
       "fonte": "ASL Pescara",
       "ok": true,
       "trovate": 0,
-      "tempo": "2.62s",
+      "tempo": "2.41s",
       "errore": ""
     },
     {
@@ -40,13 +40,13 @@
       "ok": false,
       "trovate": 0,
       "tempo": "",
-      "errore": "HTTPSConnectionPool(host='www.sanita.puglia.it', port=443): Max retries exceeded with url: /web/asl-taranto (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sanita.puglia.it', port=443) at 0x7dda986bac60>, 'Connection to www.sanita.puglia.it timed out. (connect timeout=5)'))"
+      "errore": "HTTPSConnectionPool(host='www.sanita.puglia.it', port=443): Max retries exceeded with url: /web/asl-taranto (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sanita.puglia.it', port=443) at 0x7f1a6c218170>, 'Connection to www.sanita.puglia.it timed out. (connect timeout=5)'))"
     },
     {
       "fonte": "ASL Teramo",
       "ok": true,
       "trovate": 0,
-      "tempo": "1.86s",
+      "tempo": "2.16s",
       "errore": ""
     },
     {
@@ -54,14 +54,14 @@
       "ok": false,
       "trovate": 0,
       "tempo": "",
-      "errore": "HTTPSConnectionPool(host='www.asmbasilicata.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.asmbasilicata.it', port=443) at 0x7dda904b1550>, 'Connection to www.asmbasilicata.it timed out. (connect timeout=5)'))"
+      "errore": "HTTPSConnectionPool(host='www.asmbasilicata.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.asmbasilicata.it', port=443) at 0x7f1a54c70fb0>, 'Connection to www.asmbasilicata.it timed out. (connect timeout=5)'))"
     },
     {
       "fonte": "ASP Potenza",
       "ok": false,
       "trovate": 0,
       "tempo": "",
-      "errore": "HTTPSConnectionPool(host='www.aspbasilicata.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aspbasilicata.it', port=443) at 0x7dda905b1190>, 'Connection to www.aspbasilicata.it timed out. (connect timeout=5)'))"
+      "errore": "HTTPSConnectionPool(host='www.aspbasilicata.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aspbasilicata.it', port=443) at 0x7f1a54a52300>, 'Connection to www.aspbasilicata.it timed out. (connect timeout=5)'))"
     },
     {
       "fonte": "ASReM Molise",
@@ -74,7 +74,7 @@
       "fonte": "CUC Terra di Leuca",
       "ok": true,
       "trovate": 0,
-      "tempo": "1.38s",
+      "tempo": "1.86s",
       "errore": ""
     },
     {
@@ -82,7 +82,7 @@
       "ok": false,
       "trovate": 0,
       "tempo": "",
-      "errore": "HTTPSConnectionPool(host='www.comune.bari.it', port=443): Max retries exceeded with url: /bandi-di-gara-e-contratti (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.comune.bari.it', port=443) at 0x7dda9a8d93a0>, 'Connection to www.comune.bari.it timed out. (connect timeout=5)'))"
+      "errore": "HTTPSConnectionPool(host='www.comune.bari.it', port=443): Max retries exceeded with url: /bandi-di-gara-e-contratti (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.comune.bari.it', port=443) at 0x7f1a6d355190>, 'Connection to www.comune.bari.it timed out. (connect timeout=5)'))"
     },
     {
       "fonte": "Comune di Lecce - Gare",
@@ -95,29 +95,29 @@
       "fonte": "Comune di Taranto - Gare",
       "ok": true,
       "trovate": 7,
-      "tempo": "3.83s",
+      "tempo": "5.2s",
       "errore": ""
     },
     {
       "fonte": "Consip - Ricerca gare",
       "ok": true,
       "trovate": 0,
-      "tempo": "0.96s",
+      "tempo": "1.42s",
       "errore": ""
     },
     {
       "fonte": "Consip Open Data - Bandi e Gare",
-      "ok": true,
+      "ok": false,
       "trovate": 0,
-      "tempo": "1.23s",
-      "errore": ""
+      "tempo": "",
+      "errore": "HTTPSConnectionPool(host='dati.consip.it', port=443): Max retries exceeded with url: /api/3/action/package_show?id=dataset-bandi-e-gare (Caused by ConnectTimeoutError(<HTTPSConnection(host='dati.consip.it', port=443) at 0x7f1a6d2ed640>, 'Connection to dati.consip.it timed out. (connect timeout=5)'))"
     },
     {
       "fonte": "EmPULIA",
       "ok": false,
       "trovate": 0,
       "tempo": "",
-      "errore": "HTTPSConnectionPool(host='www.empulia.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.empulia.it', port=443) at 0x7dda7c9cf7d0>, 'Connection to www.empulia.it timed out. (connect timeout=5)'))"
+      "errore": "HTTPSConnectionPool(host='www.empulia.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.empulia.it', port=443) at 0x7f1a6c2402c0>, 'Connection to www.empulia.it timed out. (connect timeout=5)'))"
     },
     {
       "fonte": "Regione Abruzzo",
@@ -135,10 +135,10 @@
     },
     {
       "fonte": "Regione Basilicata - Bandi",
-      "ok": true,
+      "ok": false,
       "trovate": 0,
-      "tempo": "6.34s",
-      "errore": ""
+      "tempo": "",
+      "errore": "HTTPSConnectionPool(host='www.regione.basilicata.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.regione.basilicata.it', port=443) at 0x7f1a54add040>, 'Connection to www.regione.basilicata.it timed out. (connect timeout=5)'))"
     },
     {
       "fonte": "Regione Molise",
@@ -159,14 +159,14 @@
       "ok": false,
       "trovate": 0,
       "tempo": "",
-      "errore": "HTTPSConnectionPool(host='www.regione.puglia.it', port=443): Max retries exceeded with url: /bandi-e-avvisi (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.regione.puglia.it', port=443) at 0x7dda9a8c3080>, 'Connection to www.regione.puglia.it timed out. (connect timeout=5)'))"
+      "errore": "HTTPSConnectionPool(host='www.regione.puglia.it', port=443): Max retries exceeded with url: /bandi-e-avvisi (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.regione.puglia.it', port=443) at 0x7f1a6d354200>, 'Connection to www.regione.puglia.it timed out. (connect timeout=5)'))"
     },
     {
       "fonte": "SIAB Basilicata",
       "ok": false,
       "trovate": 0,
       "tempo": "",
-      "errore": "503 Server Error: Service Temporarily Unavailable for url: https://siab.regione.basilicata.it/PortaleAppalti/"
+      "errore": "HTTPSConnectionPool(host='siab.regione.basilicata.it', port=443): Max retries exceeded with url: /PortaleAppalti/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='siab.regione.basilicata.it', port=443) at 0x7f1a6d33ce90>, 'Connection to siab.regione.basilicata.it timed out. (connect timeout=5)'"
     },
     {
       "fonte": "TED Europa",
@@ -179,42 +179,42 @@
       "fonte": "Università G. d'Annunzio",
       "ok": true,
       "trovate": 3,
-      "tempo": "1.01s",
+      "tempo": "0.81s",
       "errore": ""
     },
     {
       "fonte": "Università del Molise",
       "ok": true,
       "trovate": 0,
-      "tempo": "1.91s",
+      "tempo": "3.82s",
       "errore": ""
     },
     {
       "fonte": "Università del Salento",
       "ok": true,
       "trovate": 7,
-      "tempo": "4.38s",
+      "tempo": "4.5s",
       "errore": ""
     },
     {
       "fonte": "Università dell'Aquila",
       "ok": true,
       "trovate": 0,
-      "tempo": "4.58s",
+      "tempo": "6.35s",
       "errore": ""
     },
     {
       "fonte": "Università della Basilicata",
-      "ok": true,
-      "trovate": 6,
-      "tempo": "5.07s",
-      "errore": ""
+      "ok": false,
+      "trovate": 0,
+      "tempo": "",
+      "errore": "HTTPSConnectionPool(host='portale.unibas.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='portale.unibas.it', port=443) at 0x7f1a6413fa10>, 'Connection to portale.unibas.it timed out. (connect timeout=5)'))"
     },
     {
       "fonte": "Università di Bari",
       "ok": true,
       "trovate": 0,
-      "tempo": "1.52s",
+      "tempo": "2.23s",
       "errore": ""
     }
   ],
@@ -254,7 +254,7 @@
       "importo": "",
       "fonte": "Comune di Taranto - Gare",
       "url": "https://www.comune.taranto.it/it/news/avviso-manifestazione-dinteresse-a-partecipare-alla-procedura-di-negoziata-ai-sensi-dellart-50-comma-1-lettera-e-del-d-lgs-n-36-2023-previo-confronto-di-preventivi-per-laffidamento-del-servizio-di-rimozione-sciami-e-alveari-di-api",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 75,
       "regioni_interessate": [
         "Puglia"
@@ -275,7 +275,7 @@
       "importo": "",
       "fonte": "Comune di Taranto - Gare",
       "url": "https://www.comune.taranto.it/it/page/169433",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 75,
       "regioni_interessate": [
         "Puglia"
@@ -296,7 +296,7 @@
       "importo": "",
       "fonte": "Comune di Taranto - Gare",
       "url": "https://www.comune.taranto.it/it/news/avviso-pubblico-di-co-progettazione-per-lorganizzazione-dei-winter-camp-inverno-in-gioco-2026-14-31-dicembre-2026-2088705",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 75,
       "regioni_interessate": [
         "Puglia"
@@ -338,7 +338,7 @@
       "importo": "",
       "fonte": "Comune di Taranto - Gare",
       "url": "https://www.comune.taranto.it/it#main-content",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 75,
       "regioni_interessate": [
         "Puglia"
@@ -590,7 +590,7 @@
       "importo": "",
       "fonte": "Comune di Taranto - Gare",
       "url": "https://www.comune.taranto.it/it/news/avviso-ampliamento-e-aggiornamento-dellelenco-per-gli-organi-amministrativi-delle-societa-in-house",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 65,
       "regioni_interessate": [
         "Puglia"
@@ -611,7 +611,7 @@
       "importo": "",
       "fonte": "Comune di Taranto - Gare",
       "url": "https://www.comune.taranto.it/it/news/avviso-pubblico-per-la-selezione-di-una-proposta-progettuale-finalizzata-alla-realizzazione-del-villaggio-di-natale-2026-presso-il-parco-della-musica-mediante-partecipazione-del-comune-di-taranto",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 65,
       "regioni_interessate": [
         "Puglia"
@@ -653,7 +653,7 @@
       "importo": "",
       "fonte": "Università del Salento",
       "url": "https://www.unisalento.it/cug",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 65,
       "regioni_interessate": [
         "Puglia"
@@ -674,7 +674,7 @@
       "importo": "",
       "fonte": "Comune di Taranto - Gare",
       "url": "https://www.comune.taranto.it/it/page/cug?force_preview=true",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 65,
       "regioni_interessate": [
         "Puglia"
@@ -695,7 +695,7 @@
       "importo": "",
       "fonte": "Università del Salento",
       "url": "https://www.unisalento.it/documentale-comitato-unico-garanzia",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 65,
       "regioni_interessate": [
         "Puglia"
@@ -716,7 +716,7 @@
       "importo": "",
       "fonte": "Università del Salento",
       "url": "https://www.unisalento.it/garante-ateneo",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 65,
       "regioni_interessate": [
         "Puglia"
@@ -737,7 +737,7 @@
       "importo": "",
       "fonte": "Università del Salento",
       "url": "https://www.unisalento.it/presidio-della-qualita-di-ateneo",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 65,
       "regioni_interessate": [
         "Puglia"
@@ -800,7 +800,7 @@
       "importo": "",
       "fonte": "Università del Salento",
       "url": "https://www.unisalento.it/strutture/presidio-medico",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 65,
       "regioni_interessate": [
         "Puglia"
@@ -821,7 +821,7 @@
       "importo": "",
       "fonte": "Università del Salento",
       "url": "https://www.unisalento.it/ricerca/procedura-di-brevettazione",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 65,
       "regioni_interessate": [
         "Puglia"
@@ -884,7 +884,7 @@
       "importo": "",
       "fonte": "Università del Salento",
       "url": "https://www.unisalento.it/ufficio-servizi-generali-e-patrimonio",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 65,
       "regioni_interessate": [
         "Puglia"
@@ -1955,7 +1955,7 @@
       "importo": "",
       "fonte": "Università G. d'Annunzio",
       "url": "https://www.unich.it/didattica/post-lauream/formazione-insegnanti/camafi",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 45,
       "regioni_interessate": [
         "Abruzzo"
@@ -1976,7 +1976,7 @@
       "importo": "",
       "fonte": "Università G. d'Annunzio",
       "url": "https://www.unich.it/ateneo/organizzazione/organi-di-controllo-consultivi-e-di-garanzia/presidio-della-qualita",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 45,
       "regioni_interessate": [
         "Abruzzo"
@@ -2039,7 +2039,7 @@
       "importo": "",
       "fonte": "Università G. d'Annunzio",
       "url": "https://www.unich.it/#main-content",
-      "rilevato_il": "17/12/2026 11:37",
+      "rilevato_il": "17/12/2026 17:55",
       "punteggio": 45,
       "regioni_interessate": [
         "Abruzzo"
